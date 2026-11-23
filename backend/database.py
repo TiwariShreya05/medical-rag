@@ -194,6 +194,7 @@ def get_report_by_id(report_id, user_id):
         if not row:
             return None
         row["patient_info"] = json.loads(row["patient_info"]) if row["patient_info"] else None
+        
         row["search_terms"] = json.loads(row["search_terms"]) if row["search_terms"] else []
         row["sources"] = json.loads(row["sources"]) if row["sources"] else []
         return row
