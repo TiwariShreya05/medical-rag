@@ -110,6 +110,7 @@ def get_user_count() -> int:
     with get_db() as conn:
         cur = conn.cursor()
         cur.execute("SELECT COUNT(*) FROM users")
+        
         count = cur.fetchone()[0]
         cur.close()
         return count    
