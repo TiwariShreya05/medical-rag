@@ -69,6 +69,7 @@ def init_db():
         CREATE TABLE IF NOT EXISTS reports (
             id INT AUTO_INCREMENT PRIMARY KEY,
             user_id INT NOT NULL,
+            
             filename TEXT,
             patient_info TEXT,
             thought TEXT,
