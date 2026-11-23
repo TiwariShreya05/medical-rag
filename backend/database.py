@@ -140,6 +140,7 @@ def save_report(user_id, filename, patient_info, thought, observation,
             """INSERT INTO reports
                (user_id, filename, patient_info, thought, observation,
                 search_terms, analysis, sources, extraction_method)
+                
                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)""",
             (
                 user_id,
