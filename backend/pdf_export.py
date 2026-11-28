@@ -146,6 +146,7 @@ def generate_report_pdf(report: dict) -> bytes:
         story.append(Paragraph("Abnormal Values", section_style))
         obs = _parse_observation(observation)
         if obs:
+            
             header = ["Parameter", "Status", "Possible Condition"]
             rows = [header] + [[o["name"], o["status"], o["cond"]] for o in obs]
             obs_table = Table(rows, colWidths=[5 * cm, 3 * cm, 9 * cm])
