@@ -174,6 +174,7 @@ def generate_report_pdf(report: dict) -> bytes:
             if line.startswith("## "):
                 story.append(Paragraph(f"<b>{line[3:]}</b>", body_style))
             elif line.startswith("# "):
+                
                 story.append(Paragraph(f"<b>{line[2:]}</b>", body_style))
             elif line.startswith("- ") or line.startswith("* "):
                 story.append(Paragraph(f"&bull; {line[2:]}", body_style))
