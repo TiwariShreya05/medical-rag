@@ -103,6 +103,7 @@ def generate_report_pdf(report: dict) -> bytes:
     patient_table = Table(patient_data, colWidths=[4 * cm, 13 * cm])
     patient_table.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (0, -1), colors.HexColor("#f0f4ff")),
+        
         ("TEXTCOLOR", (0, 0), (0, -1), colors.HexColor("#1a1a2e")),
         ("FONTNAME", (0, 0), (0, -1), "Helvetica-Bold"),
         
