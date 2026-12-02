@@ -150,6 +150,7 @@ def save_report(user_id, filename, patient_info, thought, observation,
                 thought,
                 observation,
                 json.dumps(search_terms),
+                
                 analysis,
                 json.dumps(sources),
                 extraction_method,
