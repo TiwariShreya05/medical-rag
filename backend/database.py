@@ -136,6 +136,7 @@ def create_user(username: str, password_hash: str):
 def save_report(user_id, filename, patient_info, thought, observation,
                  search_terms, analysis, sources, extraction_method):
     with get_db() as conn:
+        
         cur = conn.cursor()
         cur.execute(
             """INSERT INTO reports
