@@ -40,6 +40,7 @@ def create_access_token(username: str) -> str:
     expire = datetime.now(timezone.utc) + timedelta(hours=TOKEN_EXPIRE_HOURS)
  
     payload = {"sub": username, "exp": expire}
+ 
     return jwt.encode(payload, SECRET_KEY, algorithm=ALGORITHM)
 
 
