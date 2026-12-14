@@ -104,6 +104,7 @@ def get_user_by_username(username: str):
     with get_db() as conn:
         cur = conn.cursor(dictionary=True)
         cur.execute("SELECT * FROM users WHERE username = %s", (username,))
+        
         row = cur.fetchone()
         cur.close()
         return row
