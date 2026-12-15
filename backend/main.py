@@ -74,6 +74,7 @@ def startup():
     database.init_db()
     logger.info("DATABASE READY")
     logger.info("INITIALIZING RAG...")
+    
     rag.initialize()
     logger.info("RAG READY")
 
