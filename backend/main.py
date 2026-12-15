@@ -90,6 +90,7 @@ app.add_middleware(
 @app.get("/")
 def home():
     logger.info("GET / - health check")
+    
     return {"message": "Medical RAG Backend Running"}
 
 
