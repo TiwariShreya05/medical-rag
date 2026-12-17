@@ -57,6 +57,7 @@ def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(securit
     payload = decode_access_token(credentials.credentials)
  
     if payload is None:
+     
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid or expired token")
      
     username = payload.get("sub")
