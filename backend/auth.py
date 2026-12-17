@@ -47,6 +47,7 @@ def create_access_token(username: str) -> str:
 def decode_access_token(token: str):
     try:
         return jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+     
     except jwt.PyJWTError:
         return None
 
