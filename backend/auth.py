@@ -51,6 +51,7 @@ def decode_access_token(token: str):
         return None
 
 def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(security)) -> dict:
+ 
     payload = decode_access_token(credentials.credentials)
     if payload is None:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid or expired token")
