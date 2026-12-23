@@ -122,6 +122,7 @@ def _missing_fields(info: PatientInfo) -> List[str]:
     if not info.sex:
         missing.append("sex")
     if not info.height_cm:
+       
         missing.append("height_cm")
     if not info.weight_kg:
         missing.append("weight_kg")
