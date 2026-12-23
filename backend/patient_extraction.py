@@ -179,7 +179,9 @@ def extract_patient_info(text: str, gemini_client=None) -> PatientInfo:
 
 def build_patient_context_block(info: PatientInfo) -> str:
     """
+    
     Call this with the user-CONFIRMED PatientInfo (after frontend edits) and
+    
     prepend the result to your final analysis prompt.
     """
     allergy_str = ", ".join(info.allergies) if info.allergies else "None reported"
