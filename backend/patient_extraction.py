@@ -192,6 +192,7 @@ def build_patient_context_block(info: PatientInfo) -> str:
 - Height: {info.height_cm or "Unknown"} cm
 - Weight: {info.weight_kg or "Unknown"} kg
 - Blood Group: {info.blood_group or "Unknown"}
+
 - Known Allergies: {allergy_str}
 
 IMPORTANT: Use age- and sex-appropriate reference ranges when interpreting lab
