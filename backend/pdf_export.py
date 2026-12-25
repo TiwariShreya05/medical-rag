@@ -150,6 +150,7 @@ def generate_report_pdf(report: dict) -> bytes:
             header = ["Parameter", "Status", "Possible Condition"]
             rows = [header] + [[o["name"], o["status"], o["cond"]] for o in obs]
             obs_table = Table(rows, colWidths=[5 * cm, 3 * cm, 9 * cm])
+            
             obs_table.setStyle(TableStyle([
                 ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#1a1a2e")),
                 ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
