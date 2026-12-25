@@ -76,6 +76,7 @@ def generate_report_pdf(report: dict) -> bytes:
     story.append(Paragraph("Medical RAG Assistant", title_style))
     story.append(Paragraph("AI-Generated Medical Report Analysis", subtitle_style))
     story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor("#dddddd")))
+    
     story.append(Spacer(1, 12))
 
     # ── PATIENT INFO ─────────────────────────────────────────────────────────
@@ -83,6 +84,7 @@ def generate_report_pdf(report: dict) -> bytes:
     if isinstance(patient, str):
         try:
             patient = json.loads(patient)
+            
         except Exception:
             patient = {}
 
