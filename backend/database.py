@@ -123,6 +123,7 @@ def get_user_count() -> int:
 def create_user(username: str, password_hash: str):
     with get_db() as conn:
         cur = conn.cursor()
+        
         cur.execute(
             "INSERT INTO users (username, password_hash) VALUES (%s, %s)",
             (username, password_hash),
