@@ -126,6 +126,7 @@ def create_user(username: str, password_hash: str):
         
         cur.execute(
             "INSERT INTO users (username, password_hash) VALUES (%s, %s)",
+            
             (username, password_hash),
         )
         
