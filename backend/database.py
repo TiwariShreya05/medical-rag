@@ -154,6 +154,7 @@ def save_report(user_id, filename, patient_info, thought, observation,
                 json.dumps(patient_info),
                 thought,
                 observation,
+                
                 json.dumps(search_terms),
                 
                 analysis,
