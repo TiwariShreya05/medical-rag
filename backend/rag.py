@@ -143,6 +143,7 @@ def semantic_recursive_split(all_docs):
     final_chunks = []
     for doc in semantic_docs:
         splits = recursive_splitter.create_documents([doc.page_content])
+     
         final_chunks.extend(splits)
 
     log.info(f"Final chunks after recursive split: {len(final_chunks)}")
