@@ -47,6 +47,7 @@ gemini_client = genai.Client(api_key=api_key)
 
 def generate_with_retry(model, contents, retries=3, delay=10):
     """Calls Gemini and retries on transient errors (like 503 overload) before giving up.
+    
     Returns the response text, or "" if every attempt fails."""
     import time
     for attempt in range(retries + 1):
