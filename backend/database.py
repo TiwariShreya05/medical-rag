@@ -174,6 +174,7 @@ def save_report(user_id, filename, patient_info, thought, observation,
 def get_reports_for_user(user_id):
     """List (without full analysis text) of everything this user has analyzed — newest first."""
     with get_db() as conn:
+        
         cur = conn.cursor(dictionary=True)
         cur.execute(
             """SELECT id, filename, patient_info, created_at
