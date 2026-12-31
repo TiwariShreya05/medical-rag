@@ -196,6 +196,7 @@ def get_report_by_id(report_id, user_id):
     """
     with get_db() as conn:
         cur = conn.cursor(dictionary=True)
+        
         cur.execute(
             "SELECT * FROM reports WHERE id = %s AND user_id = %s",
             (report_id, user_id),
