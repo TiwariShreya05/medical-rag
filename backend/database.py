@@ -110,6 +110,7 @@ def get_user_by_username(username: str):
         return row
     
 def get_user_count() -> int:
+    
     with get_db() as conn:
         
         cur = conn.cursor()
