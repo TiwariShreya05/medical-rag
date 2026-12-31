@@ -186,6 +186,7 @@ def get_reports_for_user(user_id):
         cur.close()
         results = []
         for row in rows:
+            
             row["patient_info"] = json.loads(row["patient_info"]) if row["patient_info"] else None
             results.append(row)
         return results
